@@ -1,0 +1,592 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.3,
+    "word": "Main"
+  },
+  {
+    "start": 0.3,
+    "end": 0.68,
+    "word": "GTA"
+  },
+  {
+    "start": 0.68,
+    "end": 1.12,
+    "word": "6"
+  },
+  {
+    "start": 1.12,
+    "end": 1.74,
+    "word": "seharian"
+  },
+  {
+    "start": 1.74,
+    "end": 2.1,
+    "word": "emang"
+  },
+  {
+    "start": 2.1,
+    "end": 2.42,
+    "word": "bikin"
+  },
+  {
+    "start": 2.42,
+    "end": 2.58,
+    "word": "lupa"
+  },
+  {
+    "start": 2.58,
+    "end": 3.14,
+    "word": "daratan,"
+  },
+  {
+    "start": 3.7,
+    "end": 3.9,
+    "word": "sampai"
+  },
+  {
+    "start": 3.9,
+    "end": 4.16,
+    "word": "kamu"
+  },
+  {
+    "start": 4.16,
+    "end": 4.32,
+    "word": "gak"
+  },
+  {
+    "start": 4.32,
+    "end": 4.94,
+    "word": "sadar,"
+  },
+  {
+    "start": 5.24,
+    "end": 5.42,
+    "word": "hawa"
+  },
+  {
+    "start": 5.42,
+    "end": 5.62,
+    "word": "di"
+  },
+  {
+    "start": 5.62,
+    "end": 5.82,
+    "word": "ruangan"
+  },
+  {
+    "start": 5.82,
+    "end": 6.36,
+    "word": "mendadak"
+  },
+  {
+    "start": 6.36,
+    "end": 6.86,
+    "word": "dingin"
+  },
+  {
+    "start": 6.86,
+    "end": 7.42,
+    "word": "menusuk."
+  },
+  {
+    "start": 7.84,
+    "end": 8.0,
+    "word": "Pas"
+  },
+  {
+    "start": 8.0,
+    "end": 8.24,
+    "word": "kamu"
+  },
+  {
+    "start": 8.24,
+    "end": 8.5,
+    "word": "noleh"
+  },
+  {
+    "start": 8.5,
+    "end": 8.64,
+    "word": "ke"
+  },
+  {
+    "start": 8.64,
+    "end": 9.12,
+    "word": "belakang,"
+  },
+  {
+    "start": 9.54,
+    "end": 9.98,
+    "word": "istrimu"
+  },
+  {
+    "start": 9.98,
+    "end": 10.14,
+    "word": "udah"
+  },
+  {
+    "start": 10.14,
+    "end": 10.54,
+    "word": "berdiri"
+  },
+  {
+    "start": 10.54,
+    "end": 11.06,
+    "word": "kaku"
+  },
+  {
+    "start": 11.06,
+    "end": 11.28,
+    "word": "dengan"
+  },
+  {
+    "start": 11.28,
+    "end": 11.7,
+    "word": "tatapan"
+  },
+  {
+    "start": 11.7,
+    "end": 12.12,
+    "word": "maut."
+  },
+  {
+    "start": 12.64,
+    "end": 12.7,
+    "word": "Di"
+  },
+  {
+    "start": 12.7,
+    "end": 13.34,
+    "word": "sampingnya,"
+  },
+  {
+    "start": 13.7,
+    "end": 14.08,
+    "word": "cucian"
+  },
+  {
+    "start": 14.08,
+    "end": 14.32,
+    "word": "masih"
+  },
+  {
+    "start": 14.32,
+    "end": 14.9,
+    "word": "segunung,"
+  },
+  {
+    "start": 15.34,
+    "end": 15.66,
+    "word": "jemuran"
+  },
+  {
+    "start": 15.66,
+    "end": 15.9,
+    "word": "belum"
+  },
+  {
+    "start": 15.9,
+    "end": 16.44,
+    "word": "diangkat,"
+  },
+  {
+    "start": 16.88,
+    "end": 16.94,
+    "word": "dan"
+  },
+  {
+    "start": 16.94,
+    "end": 17.46,
+    "word": "anakmu"
+  },
+  {
+    "start": 17.46,
+    "end": 17.7,
+    "word": "lagi"
+  },
+  {
+    "start": 17.7,
+    "end": 18.16,
+    "word": "mangap"
+  },
+  {
+    "start": 18.16,
+    "end": 18.72,
+    "word": "kelaparan."
+  },
+  {
+    "start": 19.36,
+    "end": 19.72,
+    "word": "Begitu"
+  },
+  {
+    "start": 19.72,
+    "end": 20.0,
+    "word": "jari"
+  },
+  {
+    "start": 20.0,
+    "end": 20.32,
+    "word": "istri"
+  },
+  {
+    "start": 20.32,
+    "end": 20.58,
+    "word": "mulai"
+  },
+  {
+    "start": 20.58,
+    "end": 20.98,
+    "word": "nyentuh"
+  },
+  {
+    "start": 20.98,
+    "end": 21.3,
+    "word": "tombol"
+  },
+  {
+    "start": 21.3,
+    "end": 21.58,
+    "word": "power"
+  },
+  {
+    "start": 21.58,
+    "end": 22.12,
+    "word": "konsol,"
+  },
+  {
+    "start": 22.52,
+    "end": 22.94,
+    "word": "insting"
+  },
+  {
+    "start": 22.94,
+    "end": 23.3,
+    "word": "bertahan"
+  },
+  {
+    "start": 23.3,
+    "end": 23.76,
+    "word": "hidupmu"
+  },
+  {
+    "start": 23.76,
+    "end": 24.22,
+    "word": "langsung"
+  },
+  {
+    "start": 24.22,
+    "end": 24.72,
+    "word": "aktif."
+  },
+  {
+    "start": 25.14,
+    "end": 25.44,
+    "word": "Stik"
+  },
+  {
+    "start": 25.44,
+    "end": 25.62,
+    "word": "game"
+  },
+  {
+    "start": 25.62,
+    "end": 25.96,
+    "word": "langsung"
+  },
+  {
+    "start": 25.96,
+    "end": 26.22,
+    "word": "kamu"
+  },
+  {
+    "start": 26.22,
+    "end": 26.58,
+    "word": "oper"
+  },
+  {
+    "start": 26.58,
+    "end": 26.76,
+    "word": "ke"
+  },
+  {
+    "start": 26.76,
+    "end": 26.94,
+    "word": "tangan"
+  },
+  {
+    "start": 26.94,
+    "end": 27.24,
+    "word": "anak"
+  },
+  {
+    "start": 27.24,
+    "end": 27.68,
+    "word": "bayi,"
+  },
+  {
+    "start": 27.94,
+    "end": 28.12,
+    "word": "terus"
+  },
+  {
+    "start": 28.12,
+    "end": 28.42,
+    "word": "kamu"
+  },
+  {
+    "start": 28.42,
+    "end": 28.84,
+    "word": "pura-pura"
+  },
+  {
+    "start": 28.84,
+    "end": 29.26,
+    "word": "marahin"
+  },
+  {
+    "start": 29.26,
+    "end": 29.46,
+    "word": "dia."
+  },
+  {
+    "start": 29.46,
+    "end": 30.16,
+    "word": "Tuh"
+  },
+  {
+    "start": 30.16,
+    "end": 30.42,
+    "word": "kan"
+  },
+  {
+    "start": 30.42,
+    "end": 30.6,
+    "word": "dek,"
+  },
+  {
+    "start": 30.98,
+    "end": 31.58,
+    "word": "dibilangin"
+  },
+  {
+    "start": 31.58,
+    "end": 31.8,
+    "word": "papa"
+  },
+  {
+    "start": 31.8,
+    "end": 32.06,
+    "word": "jangan"
+  },
+  {
+    "start": 32.06,
+    "end": 32.24,
+    "word": "main"
+  },
+  {
+    "start": 32.24,
+    "end": 32.42,
+    "word": "game"
+  },
+  {
+    "start": 32.42,
+    "end": 32.78,
+    "word": "terus,"
+  },
+  {
+    "start": 33.32,
+    "end": 33.42,
+    "word": "mama"
+  },
+  {
+    "start": 33.42,
+    "end": 33.6,
+    "word": "jadi"
+  },
+  {
+    "start": 33.6,
+    "end": 34.04,
+    "word": "marah"
+  },
+  {
+    "start": 34.04,
+    "end": 34.24,
+    "word": "kan?"
+  },
+  {
+    "start": 34.84,
+    "end": 35.46,
+    "word": "Padahal"
+  },
+  {
+    "start": 35.46,
+    "end": 35.66,
+    "word": "si"
+  },
+  {
+    "start": 35.66,
+    "end": 35.88,
+    "word": "anak"
+  },
+  {
+    "start": 35.88,
+    "end": 36.18,
+    "word": "megang"
+  },
+  {
+    "start": 36.18,
+    "end": 36.58,
+    "word": "stiknya"
+  },
+  {
+    "start": 36.58,
+    "end": 36.78,
+    "word": "aja"
+  },
+  {
+    "start": 36.78,
+    "end": 37.36,
+    "word": "kebalik"
+  },
+  {
+    "start": 37.36,
+    "end": 37.66,
+    "word": "sambil"
+  },
+  {
+    "start": 37.66,
+    "end": 37.98,
+    "word": "ngemut"
+  },
+  {
+    "start": 37.98,
+    "end": 38.46,
+    "word": "tombol."
+  },
+  {
+    "start": 38.98,
+    "end": 39.22,
+    "word": "Para"
+  },
+  {
+    "start": 39.22,
+    "end": 39.52,
+    "word": "istri,"
+  },
+  {
+    "start": 39.96,
+    "end": 40.14,
+    "word": "kalo"
+  },
+  {
+    "start": 40.14,
+    "end": 40.76,
+    "word": "suamimu"
+  },
+  {
+    "start": 40.76,
+    "end": 41.12,
+    "word": "berani"
+  },
+  {
+    "start": 41.12,
+    "end": 41.8,
+    "word": "ngambinghitamin"
+  },
+  {
+    "start": 41.8,
+    "end": 42.08,
+    "word": "anak"
+  },
+  {
+    "start": 42.08,
+    "end": 42.28,
+    "word": "kayak"
+  },
+  {
+    "start": 42.28,
+    "end": 42.9,
+    "word": "begini,"
+  },
+  {
+    "start": 43.12,
+    "end": 43.52,
+    "word": "hukumannya"
+  },
+  {
+    "start": 43.52,
+    "end": 43.76,
+    "word": "apa?"
+  },
+  {
+    "start": 44.34,
+    "end": 44.68,
+    "word": "satu"
+  },
+  {
+    "start": 44.68,
+    "end": 45.08,
+    "word": "cabut"
+  },
+  {
+    "start": 45.08,
+    "end": 45.3,
+    "word": "kabel"
+  },
+  {
+    "start": 45.3,
+    "end": 45.76,
+    "word": "listrik,"
+  },
+  {
+    "start": 46.06,
+    "end": 46.34,
+    "word": "atau"
+  },
+  {
+    "start": 46.34,
+    "end": 47.02,
+    "word": "dua"
+  },
+  {
+    "start": 47.02,
+    "end": 47.64,
+    "word": "jual"
+  },
+  {
+    "start": 47.64,
+    "end": 48.14,
+    "word": "konsolnya"
+  },
+  {
+    "start": 48.14,
+    "end": 48.32,
+    "word": "buat"
+  },
+  {
+    "start": 48.32,
+    "end": 48.54,
+    "word": "beli"
+  },
+  {
+    "start": 48.54,
+    "end": 48.82,
+    "word": "skincare?"
+  },
+  {
+    "start": 49.36,
+    "end": 49.64,
+    "word": "Tulis"
+  },
+  {
+    "start": 49.64,
+    "end": 49.76,
+    "word": "di"
+  },
+  {
+    "start": 49.76,
+    "end": 50.14,
+    "word": "komentar!"
+  }
+]

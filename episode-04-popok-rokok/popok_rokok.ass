@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTok,Segoe UI Black,54,&H00FFFFFF,&H003BD8FF,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4.5,2.5,2,36,36,285,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Jika istrimu
+Dialogue: 0,0:00:00.72,0:00:01.08,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}nyuruh beli
+Dialogue: 0,0:00:01.08,0:00:01.46,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}popok,
+Dialogue: 0,0:00:01.62,0:00:01.98,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}terus kamu
+Dialogue: 0,0:00:01.98,0:00:02.52,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}pulang malah
+Dialogue: 0,0:00:02.52,0:00:02.98,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}bawa rokok,
+Dialogue: 0,0:00:03.26,0:00:03.70,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}bilang kamu
+Dialogue: 0,0:00:03.70,0:00:04.30,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}salah dengar
+Dialogue: 0,0:00:04.30,0:00:05.08,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}karena popok
+Dialogue: 0,0:00:05.08,0:00:05.86,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}rokok kan
+Dialogue: 0,0:00:05.86,0:00:06.68,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}bunyinya mirip.
+Dialogue: 0,0:00:06.76,0:00:07.33,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Tapi kalo
+Dialogue: 0,0:00:07.33,0:00:07.95,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}istrimu cuma
+Dialogue: 0,0:00:07.95,0:00:08.61,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}senyum manis
+Dialogue: 0,0:00:08.61,0:00:09.21,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}sambil natap
+Dialogue: 0,0:00:09.21,0:00:09.69,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}dingin,
+Dialogue: 0,0:00:10.03,0:00:10.49,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}fix kamu
+Dialogue: 0,0:00:10.49,0:00:11.09,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}dalam bahaya
+Dialogue: 0,0:00:11.09,0:00:11.47,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}besar.
+Dialogue: 0,0:00:11.78,0:00:13.02,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Rokok terus...
+Dialogue: 0,0:00:13.02,0:00:13.42,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Kalo gitu
+Dialogue: 0,0:00:13.42,0:00:14.26,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}jatah malam
+Dialogue: 0,0:00:14.26,0:00:15.02,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Jumat resmi
+Dialogue: 0,0:00:15.02,0:00:15.68,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}libur sampai
+Dialogue: 0,0:00:15.68,0:00:16.48,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}bulan depan!
+Dialogue: 0,0:00:16.78,0:00:17.68,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Seketika dengkul
+Dialogue: 0,0:00:17.68,0:00:18.06,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}gemeter,
+Dialogue: 0,0:00:18.46,0:00:18.98,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}keringat dingin
+Dialogue: 0,0:00:18.98,0:00:19.52,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}ngucur,
+Dialogue: 0,0:00:19.68,0:00:20.38,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Langsung sujud
+Dialogue: 0,0:00:20.38,0:00:21.24,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}sungkem minta
+Dialogue: 0,0:00:21.24,0:00:21.60,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}maaf,
+Dialogue: 0,0:00:21.76,0:00:22.28,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}sebelum malam
+Dialogue: 0,0:00:22.28,0:00:22.72,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}ini kamu
+Dialogue: 0,0:00:22.72,0:00:23.50,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}disuruh tidur
+Dialogue: 0,0:00:23.50,0:00:23.96,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}di luar
+Dialogue: 0,0:00:23.96,0:00:24.76,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}nemenin sandal
+Dialogue: 0,0:00:24.76,0:00:25.32,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}jepit!
+Dialogue: 0,0:00:25.42,0:00:26.00,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Para suami,
+Dialogue: 0,0:00:26.42,0:00:26.94,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}kalo diancam
+Dialogue: 0,0:00:26.94,0:00:27.42,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}begini,
+Dialogue: 0,0:00:27.68,0:00:28.64,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}kamu pilih,
+Dialogue: 0,0:00:28.64,0:00:29.32,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}satu pasrah
+Dialogue: 0,0:00:29.32,0:00:29.90,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}tidur di
+Dialogue: 0,0:00:29.90,0:00:30.30,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}teras,
+Dialogue: 0,0:00:30.62,0:00:31.08,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}atau dua
+Dialogue: 0,0:00:31.08,0:00:31.78,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}langsung lari
+Dialogue: 0,0:00:31.78,0:00:32.30,TikTok,,0,0,0,,{\c&H003BD8FF&\fscx92\fscy92\t(0,70,\fscx100\fscy100)}borong popok
+Dialogue: 0,0:00:32.30,0:00:32.60,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}dua dus?
+Dialogue: 0,0:00:32.90,0:00:33.22,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}Tulis di
+Dialogue: 0,0:00:33.22,0:00:33.56,TikTok,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx100\fscy100)}komentar!

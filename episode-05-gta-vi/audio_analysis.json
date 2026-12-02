@@ -1,0 +1,195 @@
+{
+  "audio": "F:\\Konten Youtube\\AI VIDEO\\3\\episode-05-gta-vi\\audio.mp3",
+  "duration_sec": 50.521,
+  "total_frames_24fps": 1212,
+  "language": "id",
+  "silences": [
+    {
+      "start": 2.975,
+      "end": 3.097,
+      "midpoint": 3.036,
+      "duration": 0.122
+    },
+    {
+      "start": 3.342,
+      "end": 3.669,
+      "midpoint": 3.506,
+      "duration": 0.327
+    },
+    {
+      "start": 7.338,
+      "end": 7.892,
+      "midpoint": 7.615,
+      "duration": 0.554
+    },
+    {
+      "start": 8.86,
+      "end": 8.964,
+      "midpoint": 8.912,
+      "duration": 0.104
+    },
+    {
+      "start": 9.237,
+      "end": 9.538,
+      "midpoint": 9.388,
+      "duration": 0.301
+    },
+    {
+      "start": 10.592,
+      "end": 10.699,
+      "midpoint": 10.646,
+      "duration": 0.107
+    },
+    {
+      "start": 10.85,
+      "end": 10.964,
+      "midpoint": 10.907,
+      "duration": 0.114
+    },
+    {
+      "start": 12.055,
+      "end": 12.618,
+      "midpoint": 12.337,
+      "duration": 0.562
+    },
+    {
+      "start": 13.491,
+      "end": 13.685,
+      "midpoint": 13.588,
+      "duration": 0.194
+    },
+    {
+      "start": 14.954,
+      "end": 15.26,
+      "midpoint": 15.107,
+      "duration": 0.307
+    },
+    {
+      "start": 16.483,
+      "end": 16.826,
+      "midpoint": 16.655,
+      "duration": 0.342
+    },
+    {
+      "start": 18.833,
+      "end": 19.361,
+      "midpoint": 19.097,
+      "duration": 0.528
+    },
+    {
+      "start": 20.844,
+      "end": 20.926,
+      "midpoint": 20.885,
+      "duration": 0.082
+    },
+    {
+      "start": 22.233,
+      "end": 22.545,
+      "midpoint": 22.389,
+      "duration": 0.312
+    },
+    {
+      "start": 24.414,
+      "end": 24.513,
+      "midpoint": 24.464,
+      "duration": 0.099
+    },
+    {
+      "start": 24.733,
+      "end": 25.117,
+      "midpoint": 24.925,
+      "duration": 0.384
+    },
+    {
+      "start": 27.624,
+      "end": 27.938,
+      "midpoint": 27.781,
+      "duration": 0.314
+    },
+    {
+      "start": 29.632,
+      "end": 30.05,
+      "midpoint": 29.841,
+      "duration": 0.418
+    },
+    {
+      "start": 30.715,
+      "end": 30.953,
+      "midpoint": 30.834,
+      "duration": 0.238
+    },
+    {
+      "start": 33.04,
+      "end": 33.282,
+      "midpoint": 33.161,
+      "duration": 0.242
+    },
+    {
+      "start": 34.386,
+      "end": 34.843,
+      "midpoint": 34.615,
+      "duration": 0.457
+    },
+    {
+      "start": 37.934,
+      "end": 38.023,
+      "midpoint": 37.979,
+      "duration": 0.089
+    },
+    {
+      "start": 38.483,
+      "end": 39.09,
+      "midpoint": 38.786,
+      "duration": 0.607
+    },
+    {
+      "start": 39.649,
+      "end": 39.964,
+      "midpoint": 39.807,
+      "duration": 0.315
+    },
+    {
+      "start": 42.854,
+      "end": 43.11,
+      "midpoint": 42.982,
+      "duration": 0.255
+    },
+    {
+      "start": 43.876,
+      "end": 44.31,
+      "midpoint": 44.093,
+      "duration": 0.434
+    },
+    {
+      "start": 45.706,
+      "end": 46.051,
+      "midpoint": 45.878,
+      "duration": 0.345
+    },
+    {
+      "start": 46.162,
+      "end": 46.276,
+      "midpoint": 46.219,
+      "duration": 0.114
+    },
+    {
+      "start": 47.195,
+      "end": 47.307,
+      "midpoint": 47.251,
+      "duration": 0.111
+    },
+    {
+      "start": 49.094,
+      "end": 49.457,
+      "midpoint": 49.275,
+      "duration": 0.363
+    },
+    {
+      "start": 50.329,
+      "end": 50.521,
+      "midpoint": 50.425,
+      "duration": 0.192
+    }
+  ],
+  "word_count": 118
+}

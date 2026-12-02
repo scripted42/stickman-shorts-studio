@@ -1,0 +1,177 @@
+{
+  "audio": "F:\\Konten Youtube\\AI VIDEO\\3\\episode-04-popok-rokok\\audio.mp3",
+  "duration_sec": 46.42,
+  "total_frames_24fps": 1114,
+  "language": "id",
+  "silences": [
+    {
+      "start": 0.0,
+      "end": 0.098,
+      "midpoint": 0.049,
+      "duration": 0.098
+    },
+    {
+      "start": 1.479,
+      "end": 1.611,
+      "midpoint": 1.545,
+      "duration": 0.132
+    },
+    {
+      "start": 4.768,
+      "end": 5.01,
+      "midpoint": 4.889,
+      "duration": 0.242
+    },
+    {
+      "start": 6.526,
+      "end": 6.714,
+      "midpoint": 6.62,
+      "duration": 0.188
+    },
+    {
+      "start": 8.565,
+      "end": 8.681,
+      "midpoint": 8.623,
+      "duration": 0.117
+    },
+    {
+      "start": 10.111,
+      "end": 11.294,
+      "midpoint": 10.703,
+      "duration": 1.183
+    },
+    {
+      "start": 14.111,
+      "end": 14.436,
+      "midpoint": 14.273,
+      "duration": 0.324
+    },
+    {
+      "start": 15.931,
+      "end": 16.487,
+      "midpoint": 16.209,
+      "duration": 0.556
+    },
+    {
+      "start": 17.463,
+      "end": 17.703,
+      "midpoint": 17.583,
+      "duration": 0.24
+    },
+    {
+      "start": 19.275,
+      "end": 19.372,
+      "midpoint": 19.323,
+      "duration": 0.097
+    },
+    {
+      "start": 19.992,
+      "end": 20.495,
+      "midpoint": 20.244,
+      "duration": 0.503
+    },
+    {
+      "start": 20.867,
+      "end": 20.949,
+      "midpoint": 20.908,
+      "duration": 0.081
+    },
+    {
+      "start": 21.363,
+      "end": 21.73,
+      "midpoint": 21.546,
+      "duration": 0.367
+    },
+    {
+      "start": 22.307,
+      "end": 22.405,
+      "midpoint": 22.356,
+      "duration": 0.097
+    },
+    {
+      "start": 23.324,
+      "end": 23.426,
+      "midpoint": 23.375,
+      "duration": 0.103
+    },
+    {
+      "start": 25.297,
+      "end": 25.949,
+      "midpoint": 25.623,
+      "duration": 0.652
+    },
+    {
+      "start": 27.203,
+      "end": 27.489,
+      "midpoint": 27.346,
+      "duration": 0.286
+    },
+    {
+      "start": 28.623,
+      "end": 28.888,
+      "midpoint": 28.756,
+      "duration": 0.265
+    },
+    {
+      "start": 30.832,
+      "end": 31.371,
+      "midpoint": 31.101,
+      "duration": 0.539
+    },
+    {
+      "start": 33.147,
+      "end": 33.289,
+      "midpoint": 33.218,
+      "duration": 0.142
+    },
+    {
+      "start": 36.822,
+      "end": 37.744,
+      "midpoint": 37.283,
+      "duration": 0.922
+    },
+    {
+      "start": 38.291,
+      "end": 38.593,
+      "midpoint": 38.442,
+      "duration": 0.303
+    },
+    {
+      "start": 39.615,
+      "end": 39.807,
+      "midpoint": 39.711,
+      "duration": 0.192
+    },
+    {
+      "start": 40.382,
+      "end": 40.769,
+      "midpoint": 40.575,
+      "duration": 0.387
+    },
+    {
+      "start": 41.586,
+      "end": 41.692,
+      "midpoint": 41.639,
+      "duration": 0.106
+    },
+    {
+      "start": 42.509,
+      "end": 42.788,
+      "midpoint": 42.648,
+      "duration": 0.278
+    },
+    {
+      "start": 44.853,
+      "end": 45.089,
+      "midpoint": 44.971,
+      "duration": 0.235
+    },
+    {
+      "start": 46.187,
+      "end": 46.42,
+      "midpoint": 46.303,
+      "duration": 0.233
+    }
+  ],
+  "word_count": 101
+}
