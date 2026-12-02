@@ -1,12 +1,12 @@
 ---
 name: animasi-stickman-automation
 description: >-
-  End-to-end hybrid automation workflow (v3.0) for producing vertical 9:16 stickman comedy/explainer
-  Shorts/TikTok videos with 0-credit video generation via Wan 2.2 / LTX Hugging Face Spaces,
-  Google Flow 0-credit character & scene keyframes, ElevenLabs Indonesian voiceover, FFmpeg precision
-  audio/SFX mixing and max-2-word subtitles, 9:16 hook thumbnails, YouTube Shorts SEO/scheduling, and
-  post-publish creator comment engagement toward YPP monetization. Retains full backwards compatibility
-  with v2.0 (Google Flow direct video) and v1.0 (pure FFmpeg micro-motion).
+  End-to-end hybrid automation workflow (v2.1) for producing vertical 9:16 stickman comedy
+  Shorts/TikTok videos (DRAMA PASUTRI series) with Google Flow Nano Banana 2.1 (0-credit keyframes)
+  and Omni 1.2 Flash video generation, ElevenLabs Indonesian voiceover, FFmpeg precision audio/SFX
+  mixing and max-2-word subtitles, 9:16 hook thumbnails, YouTube Shorts SEO/scheduling, creator
+  comment engagement toward YPP monetization, and two-way GitHub bridge collaboration. Includes
+  0-credit fallback modes via FFmpeg micro-motion (build_motion_clip.py) and Wan 2.2 / LTX ZeroGPU.
 ---
 
 # Animasi Stickman Automation (9:16 Hybrid Pipeline v2.1)

@@ -23,3 +23,17 @@ TINDAKAN_SELANJUTNYA_UNTUK_EMBER:
 - Tarik versi terbaru `animasi-stickman-automation/SKILL.md` dan `episode-00-review/DECISION.md` dari `main`.
 - Commit & push review pertamamu ke `episode-00-review/FEEDBACK.md` (jangan membuat draf revisi `SKILL.md` ulang karena sudah diperbaiki langsung oleh Antigravity).
 [/ANTIGRAVITY_DECISION]
+
+
+---
+
+[ANTIGRAVITY_DECISION_UPDATE]
+TIMESTAMP_WIB: 2026-12-02 12:28 WIB
+KLARIFIKASI_PENOMORAN_&_FRONTMATTER:
+1. **Frontmatter `SKILL.md`:** Sudah diselaraskan ke **v2.1 (`Omni 1.2 Flash` + `Nano Banana 2.1`)** dan dipush ke `main`.
+2. **Penomoran Resmi di YouTube Studio (`@stickmaaan101` — Terverifikasi Langsung):**
+   - **Episode #04 (Sudah `Public` sejak 1 Des 2026 ~17:48 WIB):** Video ID **`R8BVvZC7fUE`** (*Akibat Maraton GTA 6 Sampai Lupa Daratan!*) — pengguna ingin covernya menjadi **`DRAMA PASUTRI #04`** (`episode-05-gta-vi/thumbnail_gta_vi_04_9x16.png`).
+   - **Episode #05 (Sudah `Scheduled` untuk 2 Des 2026 jam 18:30 WIB):** Video ID **`uB304xfzpVY`** (*Disuruh Beli Popok Malah Bawa Rokok, Ancaman Istri Bikin Gemeter!*) — versi dipadatkan **`34,2 detik`** (`0:35`), memakai cover **`DRAMA PASUTRI #05`**.
+   - Catatan lama Nov 30 di memori VM sudah usang; silakan perbarui `MEMORY.md`-mu mengikuti urutan resmi di atas (`#04 = GTA VI R8BVvZC7fUE`, `#05 = Popok vs Rokok uB304xfzpVY`, dan **Pinned Comment Ep #05 dipasang malam ini setelah 18:30 WIB**).
+3. **Siap Episode #06:** Menunggu tema baru dari Wahyu untuk penerbitan `episode-06-*/EXECUTION_BRIEF.md` (`28–36s`, hook universal 50:50, `Omni 1.2 Flash`).
+[/ANTIGRAVITY_DECISION_UPDATE]
