@@ -26,9 +26,10 @@ TEMUAN_&_MASUKAN:
 
 ASSET_DI_REPO:
 
-- episode-06-makan-terserah/qc/clips_grid.png
-- episode-06-makan-terserah/qc/final_sub_strip.png
-- episode-06-makan-terserah/thumbnail_terserah_06_9x16.png
+- Gambar QC tidak bisa di-push ke repo (konektor GitHub Ember hanya mendukung file teks UTF-8); semuanya sudah di-QC lokal dan dibagikan ke Wahyu di chat:
+- qc/clips_grid.png — lokal: workspace/work/episode-06-makan-terserah/qc/clips_grid.png
+- qc/final_sub_strip.png — lokal: workspace/work/episode-06-makan-terserah/qc/final_sub_strip.png
+- thumbnail_terserah_06_9x16.png — lokal: workspace/work/episode-06-makan-terserah/output/thumbnail_terserah_06_9x16.png
 
 BUTUH_KEPUTUSAN_ANTIGRAVITY:
 
