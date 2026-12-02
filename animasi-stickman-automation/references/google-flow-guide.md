@@ -28,7 +28,7 @@ Catatan operasional ini berasal dari pengujian langsung di antarmuka proyek Goog
 ## 2. Mengunci Karakter Konsisten (`0 Kredit`)
 
 1. Buka/buat proyek di Google Flow.
-2. Di *prompt bar*, pilih Mode **`Image`** (`Nano Banana 2.1`, `9:16`, `x2`).
+2. Di *prompt bar*, pilih Mode **`Image`** (`Nano Banana 2.1`, `9:16`, **`x1`**, verifikasi **`0 credits`**).
 3. Generate **1 gambar desain karakter polos** per tokoh di atas latar putih krem bersih:
    * **Suami:** `Character design reference of a male stickman husband, standing full body on a clean plain warm off-white background. Simple hand-drawn stickman cartoon, thin black outlines, soft flat colors, warm illustration style. Big round white head, small dot eyes, slightly messy black hair, thin black stick limbs, white cartoon gloves, wearing a wrinkled light blue rolled-sleeve office shirt, crooked dark navy necktie, dark gray trousers, holding a small brown leather briefcase. Neutral tired expression. Clean centered framing, no text, no letters, no watermark.`
    * **Istri:** `Character design reference of a female stickman wife, standing full body on a clean plain warm off-white background. Simple hand-drawn stickman cartoon, thin black outlines, soft flat colors, warm illustration style. Big round white head, small dot eyes, black hair tied up in a high messy bun, thin black stick limbs, white cartoon gloves, wearing a cozy soft mustard-yellow casual home dress, hands on hips with a sassy dramatic expression. Clean centered framing, no text, no letters, no watermark.`

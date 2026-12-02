@@ -9,14 +9,14 @@ description: >-
   with v2.0 (Google Flow direct video) and v1.0 (pure FFmpeg micro-motion).
 ---
 
-# Animasi Stickman Automation (9:16 Hybrid Pipeline v3.0)
+# Animasi Stickman Automation (9:16 Hybrid Pipeline v2.1)
 
-Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman vertikal (`9:16`) berbiaya **`0 Kredit`** (atau opsional hemat kredit), siap tayang dengan metadata SEO optimal, jadwal tayang tertarget, dan interaksi komentar awal untuk mendorong algoritma YouTube Shorts menuju monetisasi YPP.
+Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman vertikal (`9:16`) dengan **Google Flow (`Nano Banana 2.1` `0 kredit` + `Omni 1.2 Flash`)** sebagai jalur utama berstandar visual stabil dan **FFmpeg `build_motion_clip.py` (`0 kredit`)** untuk penghematan kredit, siap tayang dengan metadata SEO optimal, jadwal tayang tertarget, dan interaksi komentar awal menuju monetisasi YPP.
 
 ### Tiga Pilihan Mesin Produksi Video (Engine Modes):
-* **Mode v3.0 (Rekomendasi Utama — 0 Kredit):** Menggunakan **Wan 2.2** (Hugging Face ZeroGPU) untuk animasi interaksi karakter yang luwes dan ekspresif tanpa audio bawaan yang bising, dikombinasikan dengan keyframe Google Flow `0` kredit.
-* **Mode v2.0 (Alternatif Cloud Berbayar Kredit):** Menggunakan direct video generation di **Google Flow** (`Omni 1.2 Flash`, ~65–120 kredit/eps) bila kuota kredit Flow melimpah.
-* **Mode v1.0 (Alternatif Offline CPU 0-GPU):** Menggunakan efek kamera gerak dinamis `zoom-in` / `pan` via skrip lokal **FFmpeg** (`build_motion_clip.py`) langsung dari gambar keyframe tanpa koneksi GPU.
+* **Mode Utama — Google Flow (`Nano Banana 2.1` + `Omni 1.2 Flash`):** Jalur produksi resmi berstandar visual paling konsisten. Gunakan **`Omni 1.2 Flash`** (`720p`, `x1`, `<= 10s`), dipadukan dengan `build_motion_clip.py` (`0 kredit`) untuk adegan transisi/cutaway guna menghemat kredit. (**DILARANG** memakai `Veo 3.1 - Lite`).
+* **Mode Cadangan Cloud (`0 Kredit`) — Wan 2.2 / LTX ZeroGPU:** Cadangan bila kuota Flow habis (memiliki risiko kuota harian ZeroGPU terbatas dan pergeseran gaya/karakter).
+* **Mode Offline (`0 Kredit / 0 GPU`) — Pure FFmpeg Micro-Motion:** Efek kamera gerak `zoom-in` / `pan` (`build_motion_clip.py`) langsung dari keyframe tanpa GPU.
 
 ## Prasyarat
 
@@ -42,13 +42,13 @@ Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman 
    - **Hook Universal 50:50 Suami–Istri:** Demografi channel `50,6%` pria & `49,4%` wanita usia `25–44 tahun` (`15,8%` co-view di TV). Kalimat pembuka & judul WAJIB menyentuh konflik rumah tangga universal yang dipahami suami maupun istri di detik ke-1 (hindari istilah niche gaming/terlalu sempit sebagai kalimat pembuka).
    - **CTA Pemancing Komentar Sebelum Detik 30:** Tempatkan pertanyaan kubu/pilihan (`1` atau `2`) sebelum detik ke-30 agar sempat didengar sebelum rata-rata penonton selesai menonton (`~32–36s`).
 3. **Ejaan TTS Bersih:** Tulis `"oke"` (bukan `"ok"`), `"hapemu"` / ejaan fonetik alami, dan pakai baris kosong antarkalimat agar ElevenLabs memberi jeda napas alami (hindari tag `[pause]`).
-4. **2+ Karakter Konsisten:** Kunci ciri pakaian kontras (mis. *Suami*: kemeja biru muda lengan gulung, dasi gelap miring, celana abu-abu, tas kerja; *Istri*: rambut cepol tinggi, daster kuning mustard).
+4. **2+ Karakter Konsisten Sesuai Konteks Cerita:** Kunci identitas garis, wajah, dan gaya rambut tokoh (mis. *Suami* berambut hitam agak acak; *Istri* rambut cepol tinggi + daster kuning mustard). **Outfit tokoh WAJIB menyesuaikan latar adegan** (mis. kemeja biru muda & dasi untuk adegan pulang kantor/pasar; kaos kasual & celana pendek untuk adegan santai di rumah), lalu dikunci konsisten di semua scene episode tersebut.
 
 ### Tahap 2 — Referensi Karakter & Keyframe `9:16` (`0 Kredit`) di Google Flow
 Ikuti detail UI pada [Panduan Google Flow](./references/google-flow-guide.md):
 1. Buka atau buat proyek di `https://flow.google.com`.
-2. Di mode **`Image`** (`Nano Banana 2.1`, **`9:16`**, **`x2`**), verifikasi **`0 credits`**. Generate desain karakter polos jika belum ada, lalu simpan varian ber-*headroom* lega ke **`Characters` → `New character` → `Add from project`**.
-3. Kembali ke `All media`, ubah `Output count` ke **`x1`**, attach karakter lewat `+` / `Ingredients`, verifikasi tetap **`0 credits`**, lalu generate **1 gambar *start-frame* `9:16` per scene**.
+2. Di mode **`Image`**, pilih **`Nano Banana 2.1`**, rasio **`9:16`**, Output count **`x1`** (wajib **`0 credits`**). Generate desain karakter polos jika belum ada, lalu simpan varian ber-*headroom* lega ke **`Characters` → `New character` → `Add from project`**.
+3. Di `All media`, tetap pakai **`x1`** (`0 credits`), attach karakter lewat `+` / `Ingredients`, lalu generate **1 gambar *start-frame* `9:16` per scene**.
    - **Wajib cantumkan warna pakaian eksplisit** setiap tokoh di setiap prompt dan `bottom 25% clean, mouths closed, no text, no letters`.
    - Pindahkan *draft* yang warnanya bergeser ke **Trash** dan generate ulang (`0` kredit).
 
@@ -67,27 +67,23 @@ Ikuti detail UI pada [Panduan Google Flow](./references/google-flow-guide.md):
    ```
 
 ### Tahap 4 — Pembuatan Klip Video (Pilih Engine Sesuai Kebutuhan)
-Pilih salah satu dari 3 opsi strategi produksi klip `clips/scene_01.mp4 .. scene_NN.mp4`:
+Pilih strategi produksi klip `clips/scene_01.mp4 .. scene_NN.mp4`:
 
-* **Mode v3.0 — Wan 2.2 / LTX Zero-Credit I2V (`0 Kredit` — Rekomendasi Utama):**
-  Ikuti [Panduan Wan 2.2 Hugging Face](./references/wan2-2-huggingface-guide.md).
-  1. Ambil keyframe `0` kredit dari Google Flow / Imagen.
-  2. Buka Space `https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster` (atau Space cadangan `Lightricks/LTX-2-3`).
-  3. Upload keyframe, masukkan prompt gerak komedi 2D (contoh: *"Gentle natural 2D cartoon animation of this scene. Woman scolding while placing hands on hips, husband looking down sheepishly, keep stickman lines and colors identical, no morphing, no text"*).
-  4. Unduh MP4 hasil render (~35 detik proses). Output murni visual tanpa audio bising, bebas digabungkan dengan sound FX dan dubbing ElevenLabs di Tahap 5.
-
-* **Mode v2.0 — Google Flow `Omni 1.2 Flash` (`~65–120 Kredit / Episode`):**
+* **Mode Utama — Google Flow `Omni 1.2 Flash` + Hybrid Motion (`~65–120 Kredit / Episode`):**
   Pilih model **`Omni 1.2 Flash`** di mode `Video` → `Frames` (`9:16`, `720p`, **`x1`**).
-  * **WAJIB `Omni 1.2 Flash` (JANGAN pakai `Veo 3.1 - Lite`):** Berdasarkan uji produksi nyata, hasil visual & gerakan `Veo 3.1 - Lite` tidak konsisten dengan gaya kartun stickman 2D kita; `Omni 1.2 Flash` menjaga garis, warna baju, dan ekspresi tetap stabil.
+  * **WAJIB `Omni 1.2 Flash` (DILARANG pakai `Veo 3.1 - Lite`):** Hasil uji produksi membuktikan `Veo 3.1 - Lite` tidak konsisten dengan gaya kartun stickman 2D kita; `Omni 1.2 Flash` menjaga garis, warna baju, dan ekspresi tetap stabil.
   * **Aturan Hemat Kredit (`<= 10s`):** Tarif `Omni 1.2 Flash` adalah **`3 kredit/detik`** untuk `3s–10s` (mis. `5s = 15 kredit`, `8s = 24 kredit`), lalu melonjak **2× lipat** di `11s+`. Selalu jaga durasi klip `<= 10s` (ideal `4s–8s`).
   * Untuk menghemat kuota kredit Flow, padukan 3–5 adegan aksi utama via `Omni 1.2 Flash` dengan 1–2 adegan cutaway/CTA via `build_motion_clip.py` (`0 kredit`).
+
+* **Mode Cadangan (`0 Kredit`) — Wan 2.2 / LTX ZeroGPU I2V:**
+  Cadangan opsional bila kredit Flow habis; ikuti [Panduan Wan 2.2 Hugging Face](./references/wan2-2-huggingface-guide.md). Perhatikan risiko antrean/limit kuota harian ZeroGPU dan potensi pergeseran bentuk tokoh.
 
 * **Mode v1.0 — Pure Micro-Motion FFmpeg (`0 Kredit / 0 GPU`):**
   Ubah gambar keyframe `0` kredit menjadi klip gerak kamera dinamis (`zoom-in` / `zoom-out` / `pan` + trek audio hening `48 kHz` stereo) secara instan offline:
   ```bash
   python ./scripts/build_motion_clip.py --image "<keyframe.png>" --duration 3.5 --effect zoom_in --out "<project>/clips/scene_07.mp4"
   ```
-  Dapat juga dikombinasikan dengan Mode v3.0 untuk adegan cutaway/transisi singkat.
+  Dapat juga dikombinasikan dengan Mode Utama (`Omni 1.2 Flash`) untuk adegan cutaway/transisi singkat hemat kredit.
 
 **QC Visual Wajib:** Buat *contact sheet* `tile=3xN` (awal/tengah/akhir semua klip) dan periksa konsistensi warna pakaian, ketiadaan teks acak, dan keutuhan proporsi tokoh.
 

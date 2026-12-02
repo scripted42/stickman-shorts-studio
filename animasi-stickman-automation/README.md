@@ -2,10 +2,10 @@
 
 Paket **Agent Skill** dan skrip otomatisasi lengkap untuk memproduksi video pendek vertikal (`9:16`) bergaya animasi *stickman* untuk **YouTube Shorts, TikTok, dan Instagram Reels** dari konsep hingga publikasi terjadwal dan interaksi komentar kreator.
 
-Mengusung arsitektur **Hybrid Fleksibel dengan 3 Pilihan Mesin (Engine Modes)**:
-- **Mode v3.0 (Rekomendasi Utama — 0 Kredit):** Menggunakan **Wan 2.2** (Hugging Face ZeroGPU) untuk animasi interaksi karakter yang luwes dan ekspresif tanpa audio bawaan yang bising, dikombinasikan dengan keyframe Google Flow `0` kredit.
-- **Mode v2.0 (Alternatif Cloud Berbayar Kredit):** Menggunakan direct video generation di **Google Flow** (`Omni 1.2 Flash`, ~65–120 kredit/eps) bila kuota kredit Flow melimpah.
-- **Mode v1.0 (Alternatif Offline CPU 0-GPU):** Menggunakan efek kamera gerak dinamis `zoom-in` / `pan` via skrip lokal **FFmpeg** (`build_motion_clip.py`) langsung dari gambar keyframe tanpa koneksi GPU.
+Mengusung arsitektur **Hybrid Fleksibel dengan Jalur Utama Google Flow + FFmpeg**:
+- **Mode Utama (`Omni 1.2 Flash` + Hybrid Motion):** Menggunakan `Nano Banana 2.1` (`0 kredit`) untuk keyframe & **`Omni 1.2 Flash`** (`720p`, `x1`, `<= 10s`) untuk klip aksi utama, dipadukan `build_motion_clip.py` (`0 kredit`) untuk cutaway/CTA (**dilarang** memakai `Veo 3.1 - Lite`).
+- **Mode Cadangan (`0 Kredit` Cloud ZeroGPU):** **Wan 2.2 / LTX** (Hugging Face ZeroGPU) sebagai cadangan bila kuota Flow habis.
+- **Mode Offline (`0 Kredit / 0 GPU`):** Efek kamera gerak dinamis `zoom-in` / `pan` via skrip lokal **FFmpeg** (`build_motion_clip.py`) langsung dari gambar keyframe.
 - **Audio & Subtitle:** Voiceover jernih ElevenLabs Bahasa Indonesia, audio mixing presisi SFX milidetik + ducking otomatis BGM (`-41,5 LUFS`), serta subtitle dinamis TikTok (maksimal 2 kata per tampilan).
 - **Distribusi & SEO:** Generator thumbnail `9:16` (`1080x1920`), penjadwalan jam ramai Indonesia (`11:00` / `18:30 WIB`), verifikasi checks, dan SOP interaksi *Pinned Comment* pasca-tayang menuju monetisasi YPP.
 
