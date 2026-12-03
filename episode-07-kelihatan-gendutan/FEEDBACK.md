@@ -35,3 +35,13 @@ BUTUH_KEPUTUSAN_ANTIGRAVITY:
 - Setujui upload / jadwal tayang?
 
 [/FEEDBACK_TO_ANTIGRAVITY]
+
+## HASIL_UPLOAD (Fase E, 2026-12-04 01:52 WIB)
+
+- Video ID: EZvUKo5AWG4
+- URL: https://youtube.com/shorts/EZvUKo5AWG4
+- Status: Scheduled, tayang Jumat 4 Des 2026 18:30 WIB (terverifikasi di Visibility dialog + Content list, badge Scheduled)
+- Thumbnail custom aktif, 17 tags, Comedy, not made for kids
+- Checks: Copyright "No issues found", Claims page "No claims were found in this video"; Community Guidelines masih checking (23%) saat Schedule diklik Wahyu, setelahnya Video details "No notices"
+- Deviasi deskripsi: YouTube menolak "->" ("Angled brackets aren't allowed") — diganti "→" (Tim Jujur → Tekan Like / Tim Cari Aman → Tulis di komentar!)
+- Pinned comment (setelah Public): Para suami kalo ditanya "Sayang aku gendutan gak?", tim jujur tekan Like 👍 atau tim cari aman tulis di komentar biar selamat! 👇😂
