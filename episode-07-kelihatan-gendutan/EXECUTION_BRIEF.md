@@ -8,7 +8,7 @@
 - **Outfit Konsisten Episode #07 (Adegan Kamar Tidur / Depan Cermin):**
   - **Suami:** Kaos kasual abu-abu polos, celana pendek gelap, rambut hitam agak acak, sarung tangan kartun putih, kaki/lengan garis hitam tipis stickman.
   - **Istri:** Rambut cepol tinggi hitam, daster santai kuning mustard, sarung tangan kartun putih.
-- **Target Durasi Final:** **28–32 detik** (`80 kata`, narator tunggal ElevenLabs).
+- **Target Durasi Final:** **28–32 detik** (`79 kata`, narator tunggal ElevenLabs). Visual zoom-in wajah ungu tetap dieksekusi di `kf_02.png`/`scene_02.mp4` tanpa dideskripsikan di narasi suara.
 - **Kunci Durasi Klip Flow:** **JANGAN** menentukan durasi klip Flow sebelum `audio.mp3` selesai dianalisis di Fase B (`analyze_audio.py`).
 - **Catatan Keamanan Prompt Flow:** Hindari kata pemicu filter (seperti `psychic`, kekerasan, atau kata sensitif lain); deskripsikan gerakan fisik secara konkret.
 
@@ -61,7 +61,7 @@
 ---
 
 ## FASE D — RENDER VIDEO, THUMBNAIL `DRAMA PASUTRI #07`, & PACKING QC
-- **Highlight Subtitle Kuning:** `horor,gendutan,ungu,salah,tidur,luar,cantik,sehat,bahagia,selamat,deg-degan,jujur,aman`
+- **Highlight Subtitle Kuning:** `horor,gendutan,salah,tidur,luar,cantik,sehat,bahagia,selamat,deg-degan,jujur,like,aman,komentar`
 - Render video clean & final (`-16 LUFS`) via `scripts/build_videos.py` (`--prefix gendutan`).
 - Ekstrak frame awal tajam (`kf_02.png` wajah ungu atau `kf_01.png`) dan render thumbnail (`<= 18` char di baris 2 agar tidak terpotong):
   ```bash
@@ -77,15 +77,13 @@
   ```text
   Pertanyaan paling horor dari istri: "Sayang, aku kelihatan gendutan gak?" Salah jawab dikit auto tidur di luar! 😭😂
 
-  Para suami kalo ditanya begini, kalian tim:
-  1️⃣ Jawab jujur apa adanya
-  2️⃣ Cari aman kayak di video?
-
-  Tulis di komentar! 👇
+  Para suami kalo ditanya begini, kalian pilih mana:
+  👍 Tim Jujur -> Tekan Like
+  💬 Tim Cari Aman -> Tulis di komentar! 👇
 
   #shorts #animasiindonesia #kartunlucu #komedirumahtangga #stickman #pasutrilucu
   ```
 - **Category:** `Comedy` | **Audience:** `No, it's not made for kids`
 - **Tags:** `animasi stickman, animasi lucu, kartun lucu indonesia, cerita lucu suami istri, komedi rumah tangga, drama pasutri lucu, aku gendutan gak, pertanyaan horor istri, stickman indonesia, animasi pendek lucu, shorts lucu, shorts ngakak, komedi pendek, sketsa lucu, shorts animasi, stickman lucu, animasi komedi`
 - **Pinned Comment (setelah Public):**
-  `Para suami kalo ditanya "Sayang aku gendutan gak?", kamu tim 1 (berani jujur) atau tim 2 (cari aman biar selamat)? Yang pernah kejebak pertanyaan ini absen di bawah! 👇😂`
+  `Para suami kalo ditanya "Sayang aku gendutan gak?", tim jujur tekan Like 👍 atau tim cari aman tulis di komentar biar selamat! 👇😂`
