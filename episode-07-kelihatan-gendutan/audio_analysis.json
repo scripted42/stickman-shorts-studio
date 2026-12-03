@@ -1,0 +1,111 @@
+{
+  "audio": "F:\\Konten Youtube\\AI VIDEO\\3\\episode-07-kelihatan-gendutan\\audio.mp3",
+  "duration_sec": 31.843,
+  "total_frames_24fps": 764,
+  "language": "id",
+  "silences": [
+    {
+      "start": 0.0,
+      "end": 0.101,
+      "midpoint": 0.05,
+      "duration": 0.101
+    },
+    {
+      "start": 2.291,
+      "end": 2.815,
+      "midpoint": 2.553,
+      "duration": 0.525
+    },
+    {
+      "start": 3.299,
+      "end": 3.5,
+      "midpoint": 3.399,
+      "duration": 0.202
+    },
+    {
+      "start": 4.905,
+      "end": 5.27,
+      "midpoint": 5.087,
+      "duration": 0.365
+    },
+    {
+      "start": 7.991,
+      "end": 8.389,
+      "midpoint": 8.19,
+      "duration": 0.398
+    },
+    {
+      "start": 10.479,
+      "end": 10.581,
+      "midpoint": 10.53,
+      "duration": 0.102
+    },
+    {
+      "start": 12.624,
+      "end": 13.269,
+      "midpoint": 12.946,
+      "duration": 0.645
+    },
+    {
+      "start": 16.514,
+      "end": 17.27,
+      "midpoint": 16.892,
+      "duration": 0.756
+    },
+    {
+      "start": 18.206,
+      "end": 18.289,
+      "midpoint": 18.247,
+      "duration": 0.083
+    },
+    {
+      "start": 18.538,
+      "end": 18.661,
+      "midpoint": 18.599,
+      "duration": 0.123
+    },
+    {
+      "start": 20.307,
+      "end": 21.197,
+      "midpoint": 20.752,
+      "duration": 0.891
+    },
+    {
+      "start": 22.629,
+      "end": 22.738,
+      "midpoint": 22.684,
+      "duration": 0.109
+    },
+    {
+      "start": 24.96,
+      "end": 25.657,
+      "midpoint": 25.308,
+      "duration": 0.697
+    },
+    {
+      "start": 27.104,
+      "end": 27.237,
+      "midpoint": 27.17,
+      "duration": 0.133
+    },
+    {
+      "start": 27.793,
+      "end": 29.092,
+      "midpoint": 28.443,
+      "duration": 1.298
+    },
+    {
+      "start": 29.965,
+      "end": 30.217,
+      "midpoint": 30.091,
+      "duration": 0.252
+    },
+    {
+      "start": 31.582,
+      "end": 31.843,
+      "midpoint": 31.712,
+      "duration": 0.262
+    }
+  ],
+  "word_count": 80
+}

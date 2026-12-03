@@ -87,3 +87,17 @@
 - **Tags:** `animasi stickman, animasi lucu, kartun lucu indonesia, cerita lucu suami istri, komedi rumah tangga, drama pasutri lucu, aku gendutan gak, pertanyaan horor istri, stickman indonesia, animasi pendek lucu, shorts lucu, shorts ngakak, komedi pendek, sketsa lucu, shorts animasi, stickman lucu, animasi komedi`
 - **Pinned Comment (setelah Public):**
   `Para suami kalo ditanya "Sayang aku gendutan gak?", tim jujur tekan Like 👍 atau tim cari aman tulis di komentar biar selamat! 👇😂`
+
+
+---
+
+## HASIL FASE B TERKALIBRASI (SUDAH DIKERJAKAN ANTIGRAVITY — EMBER LANGSUNG MASUK FASE C & D!)
+- **Durasi Audio Aktual:** `31.843s` (`764 frames @ 24fps`)
+- **Subtitle Siap Pakai:** `episode-07-kelihatan-gendutan/subs.srt` & `subtitles.json` (`44 cues`, maks 2 kata, sudah dikalibrasi 79 kata)
+- **Scene Frames Exact (`24fps`):** **`122,189,187,109,157`** (total `764 frames`)
+  - `scene_01.mp4`: `0.000s -> 5.087s` (`122 frames`, set Flow `5s`–`6s`)
+  - `scene_02.mp4`: `5.087s -> 12.946s` (`189 frames`, set Flow **`8s`**)
+  - `scene_03.mp4`: `12.946s -> 20.752s` (`187 frames`, set Flow **`8s`**)
+  - `scene_04.mp4`: `20.752s -> 25.308s` (`109 frames`, set Flow **`5s`**)
+  - `scene_05.mp4`: `25.308s -> 31.843s` (`157 frames`, `build_motion_clip.py` `duration 6.6` `0 kredit`)
+- **Instruksi Eksekusi:** Ember **TIDAK perlu menjalankan `analyze_audio.py` / `faster-whisper`**. Cukup ambil `audio.mp3` yang diunggah di chat `muse.ai`, generate 5 keyframe + 4 klip `Omni 1.2 Flash` (`78 kredit`) + 1 motion clip, lalu render `build_videos.py` (`--prefix gendutan --scene-frames "122,189,187,109,157"`) + `build_thumbnail.py` + `qc/clips_grid.png` + `qc/final_sub_strip.png`, dan push `FEEDBACK.md`!
