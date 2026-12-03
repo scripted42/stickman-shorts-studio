@@ -36,6 +36,7 @@
 ## FASE C — KEYFRAMES (`0 Kredit`) & KLIP VIDEO (`Omni 1.2 Flash` + Motion `0 Kredit`)
 
 ### 5 Keyframe (`Nano Banana 2.1`, `9:16`, `x1`, `0 credits`)
+> **WAJIB:** Di setiap prompt keyframe (`kf_01`–`kf_05`), **WAJIB attach referensi karakter `Suami` dan `Istri` dari `Characters` (`+` / `Ingredients`)** di Google Flow sebelum klik Generate! Jika wajah/gaya meleset, langsung **Move to trash** dan generate ulang (`0 credits`).
 1. **`kf_01.png` (Pertanyaan Horor Depan Cermin):**
    > `Simple hand-drawn 2D stickman cartoon, 9:16 vertical. Stickman wife with black high messy bun wearing mustard-yellow casual home dress standing in front of a bedroom mirror looking sideways expectantly. Behind her on the bed, stickman husband in casual gray t-shirt and dark shorts freezes rigidly with wide shocked eyes. Warm off-white bedroom background, subjects framed in center-upper half, bottom 25% clean, mouths closed, no text, no letters.`
 2. **`kf_02.png` (Zoom-In Wajah Ungu + Thought Bubble Salah Jawab):**

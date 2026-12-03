@@ -28,7 +28,7 @@ Gunakan format ini setiap kali Initiator (Gemini) menyerahkan produksi episode b
 ---
 
 ## 2. DAFTAR KEYFRAME (Google Flow Image: `Nano Banana 2.1`, `9:16`, `x1`, `0 credits`)
-Attach karakter dari `Characters` (`Suami`, `Istri`, dll) jika tersedia, cantumkan warna pakaian eksplisit. Simpan ke `<project_dir>/keyframes/kf_01.png` ...
+**WAJIB attach karakter `Suami` dan `Istri` dari `Characters` (`+` / `Ingredients`)** di setiap prompt keyframe sebelum Generate agar wajah & gaya garis identik 100%, serta cantumkan warna pakaian eksplisit. Simpan ke `<project_dir>/keyframes/kf_01.png` ...
 
 1. **Scene 01 (`kf_01.png`):** `<prompt keyframe 1>`
 2. **Scene 02 (`kf_02.png`):** `<prompt keyframe 2>`
