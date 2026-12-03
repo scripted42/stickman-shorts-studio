@@ -73,7 +73,7 @@
 ---
 
 ## FASE E — SEO METADATA (Untuk Upload Setelah `APPROVED_FOR_UPLOAD`)
-- **Title YouTube (`70` char):** `Ditanya Istri "Aku Kelihatan Gendutan Gak?" Muka Auto Ungu! 😭😂 #shorts`
+- **Title YouTube (`71` char):** `Ditanya Istri "Aku Kelihatan Gendutan Gak?" Muka Auto Panik! 😱😂 #shorts`
 - **Description:**
   ```text
   Pertanyaan paling horor dari istri: "Sayang, aku kelihatan gendutan gak?" Salah jawab dikit auto tidur di luar! 😭😂
