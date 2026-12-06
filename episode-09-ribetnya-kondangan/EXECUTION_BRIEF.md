@@ -77,7 +77,7 @@
 ---
 
 ## FASE E — SEO METADATA (Untuk Upload Setelah `APPROVED_FOR_UPLOAD`)
-- **Title YouTube (`73` char):** `Ribetnya Kalo Kondangan Sama Istri! Amplop Aja Ketinggalan 😭😂 #shorts`
+- **Title YouTube (`18` char):** `Ribetnya Kondangan`
 - **Description:**
   ```text
   Siapa yang kalo mau kondangan ribetnya kayak gini!? 😭😂

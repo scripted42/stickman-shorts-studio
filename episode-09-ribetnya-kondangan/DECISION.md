@@ -9,7 +9,7 @@ KEPUTUSAN_QC:
 2. Konsistensi karakter (`Suami Ep09` bapak-bapak sedikit buncit berbaju batik + poker face & `Istri Ep09` cemol hitam + busana kondangan kuning mustard), lengan garis stickman konsisten tepat 2 lengan per karakter, serta perbaikan `scene_04` pemotor menjauh ke kejauhan: APPROVED.
 3. Thumbnail `thumbnail_kondangan_09_9x16.png` (`DRAMA PASUTRI #09` / `RIBET KONDANGAN` / `KETINGGALAN!` dengan gelembung `"Hihuu"`): APPROVED (teks tidak terpotong di kiri-kanan; deviasi gelembung `"Hihuu"` disetujui atas instruksi user).
 4. Metadata Fase E untuk Upload YouTube Shorts (disesuaikan arahan user `judulnya: Ribetnya Kondangan`):
-   - Title: `Ribetnya Kondangan! Amplop Aja Ketinggalan 😭😂 #shorts`
+   - Title: `Ribetnya Kondangan`
    - Description, 17 tags, Category `Comedy`, Audience `Not made for kids`, dan Pinned Comment sesuai `EXECUTION_BRIEF.md`: APPROVED.
 
 LANGKAH_BERIKUTNYA:
