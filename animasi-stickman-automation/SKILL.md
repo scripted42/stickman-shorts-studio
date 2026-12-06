@@ -37,17 +37,17 @@ Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman 
    - **Bagian Tengah (Bebas & Dinamis):** **DILARANG memakai pola kalimat klise yang berulang** antarepisode (seperti *"Pertama pasang muka polos..."* atau *"Lupain tuh X, gak usah banyak gaya..."*). Bebaskan alur cerita di tengah sesuai konteks masalah: bisa berupa dialog panik, aksi refleks konyol, negosiasi absurd, monolog batin dramatis, atau taktik pura-pura amnesia.
    - **Ending & CTA (Detik Akhir):** Akhiri dengan punchline menohok dan pertanyaan kubu/pilihan cepat (mis. pilihan 1 atau 2) untuk memicu perdebatan di kolom komentar.
    - Variasikan lokasi (ruang tamu, dapur, kamar mandi, pasar, mall, parkiran) dan dinamika emosi tokoh.
-2. **Panjang Ideal & Struktur (Target 28–36 Detik, 6–7 Scene):**
-   - Jaga durasi total ketat di kisaran **28–36 detik** (hasil analisa channel membuktikan Ep #01 `0:38` meraih `95%` APV & `25,8K` views, sedangkan Ep #03–04 berdurasi `0:45–0:47` anjlok APV-nya ke `75–83%` dan `0` komentar).
+2. **Panjang Ideal & Struktur (Target 24–30 Detik, 5–6 Scene Eskalasi Cepat):**
+   - Jaga durasi total ketat di kisaran **24–30 detik** (bukti data channel: Ep #06 `29,8s` meraih `98,2%` APV, Ep #08 `23,9s` tembus `28K+` views, Ep #09 `25,3s` meraih `80,2%` stayed-to-watch & `103,9%` APV replay, jauh mengungguli video `35–47 detik`).
    - **Hook Universal 50:50 Suami–Istri:** Demografi channel `50,6%` pria & `49,4%` wanita usia `25–44 tahun` (`15,8%` co-view di TV). Kalimat pembuka & judul WAJIB menyentuh konflik rumah tangga universal yang dipahami suami maupun istri di detik ke-1 (hindari istilah niche gaming/terlalu sempit sebagai kalimat pembuka).
-   - **CTA Pemancing Komentar Sebelum Detik 30:** Tempatkan pertanyaan kubu/pilihan (`1` atau `2`) sebelum detik ke-30 agar sempat didengar sebelum rata-rata penonton selesai menonton (`~32–36s`).
+   - **CTA Pemancing Komentar Lebih Awal (Detik 18–20):** Tempatkan atau perkuat pertanyaan pemancing komentar di sekitar **detik ke-18–20** (mis. saat ekspresi *poker face* suami tampil atau lewat teks layar singkat), jangan hanya di 2 detik terakhir agar penonton sempat memproses pertanyaan sebelum *swipe*.
 3. **Ejaan TTS Bersih:** Tulis `"oke"` (bukan `"ok"`), `"hapemu"` / ejaan fonetik alami, dan pakai baris kosong antarkalimat agar ElevenLabs memberi jeda napas alami (hindari tag `[pause]`).
-4. **2+ Karakter Konsisten Sesuai Konteks Cerita:** Kunci identitas garis, wajah, dan gaya rambut tokoh (mis. *Suami* berambut hitam agak acak; *Istri* rambut cepol tinggi + daster kuning mustard). **Outfit tokoh WAJIB menyesuaikan latar adegan** (mis. kemeja biru muda & dasi untuk adegan pulang kantor/pasar; kaos kasual & celana pendek untuk adegan santai di rumah), lalu dikunci konsisten di semua scene episode tersebut.
+4. **2 Karakter Terpisah & Gaya Simple Kanonik:** Pertahankan gaya stickman simple bersih (terbukti mendorong retensi tinggi): *Suami* bapak-bapak sedikit buncit dengan ekspresi datar *poker face*; *Istri* rambut cepol/cemol hitam tinggi + busana kuning mustard. Keduanya wajib konsisten memakai **tepat 2 lengan garis hitam tipis stickman** (tanpa anomali lengan ketiga/lengan tebal). **Outfit tokoh menyesuaikan latar adegan** lalu dikunci konsisten di semua scene episode tersebut.
 
 ### Tahap 2 — Referensi Karakter & Keyframe `9:16` (`0 Kredit`) di Google Flow
 Ikuti detail UI pada [Panduan Google Flow](./references/google-flow-guide.md):
 1. Buka atau buat proyek di `https://flow.google.com`.
-2. Di mode **`Image`**, pilih **`Nano Banana 2.1`**, rasio **`9:16`**, Output count **`x1`** (wajib **`0 credits`**). Generate desain karakter polos jika belum ada, lalu simpan varian ber-*headroom* lega ke **`Characters` → `New character` → `Add from project`**.
+2. Di mode **`Image`**, pilih **`Nano Banana 2.1`**, rasio **`9:16`**, Output count **`x1`** (wajib **`0 credits`**). **Pecah dan simpan 2 karakter terpisah** (1 gambar solo `Suami`, 1 gambar solo `Istri`) ke **`Characters` → `New character` → `Add from project`** sebelum membuat keyframe scene.
 3. Di `All media`, tetap pakai **`x1`** (`0 credits`), attach karakter lewat `+` / `Ingredients`, lalu generate **1 gambar *start-frame* `9:16` per scene**.
    - **Wajib cantumkan warna pakaian eksplisit** setiap tokoh di setiap prompt dan `bottom 25% clean, mouths closed, no text, no letters`.
    - Pindahkan *draft* yang warnanya bergeser ke **Trash** dan generate ulang (`0` kredit).
@@ -116,11 +116,11 @@ Skrip ini otomatis men-trim presisi `24 fps`, menyetarakan level FX mentah tiap 
      --out "<project>/thumbnail_9x16.png"
    ```
    > **Aturan Seri & Badge Konsisten:** Mulai Episode #04 ke depan, WAJIB gunakan format badge **`DRAMA PASUTRI #NN`** (bukan `TIPS & TRIK`) agar seragam dan memancing daya tarik penonton pasutri 50:50 pria–wanita.
-**Validasi:** Buka file PNG hasil akhir dan pastikan tidak ada *blur*, terpotong, atau tabrakan dengan kepala tokoh.
+**Validasi:** Buka file hasil akhir dan pastikan tidak ada *blur*, terpotong, atau tabrakan dengan kepala/tangan tokoh. Simpan juga salinan **`.jpg`** (`1080x1920`, `< 2 MB`) di samping `.png` karena picker thumbnail Shorts YouTube Studio sering menolak `.png` (`invalid format`).
 
 ### Tahap 7 — Upload, Penjadwalan Jam Ramai, & SEO YouTube Shorts
 Ikuti detail SOP pada [Panduan YouTube Shorts SEO](./references/youtube-shorts-seo.md):
-1. Siapkan **Judul Hook** (`< 75` karakter + `#shorts`), **Deskripsi Ringkas** (2 baris + 4–5 hashtag), **`No, it's not made for kids`**, dan **20 Tags Skor Tinggi** (`<= 500` karakter total).
+1. Siapkan **Judul Hook Deskriptif + Emoji** (`55–75` karakter, mis. `... 😭😂 #shorts` agar kuat di pencarian & browse; hindari judul terlalu singkat tanpa kata kunci suami/istri), **Deskripsi Ringkas** (2 baris + 4–5 hashtag), **`No, it's not made for kids`**, dan **17–20 Tags Skor Tinggi** (`<= 500` karakter total).
 2. Buka `https://studio.youtube.com` (`Create` → `Upload videos`). Jika `setInputFiles` diblokir pada halaman terproteksi akun, minta pengguna memilih video + thumbnail secara manual di panel browser, lalu agen mengisi seluruh metadata di `Details`.
 3. **Jadwalkan Jam Tayang Terbaik (WIB):** Pilih **`Schedule`** ke jendela aktif Indonesia: **`11:00 AM` WIB** (istirahat siang), **`18:30 WIB`** (30 menit sebelum *primetime* malam `19:00–21:00 WIB`), atau uji A/B antar-episode dengan jarak sehat minimal 12–18 jam.
 4. Verifikasi status `Checks complete. No issues found.`, thumbnail kustom tampil aktif, dan jadwal tayang sesuai.
