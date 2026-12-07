@@ -31,12 +31,13 @@ Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman 
 
 ## Ringkasan Tahapan (Step-by-Step)
 
-### Tahap 1 — Konsep Naskah Bebas, Dinamis, & Desain Karakter
-1. **Aturan Variasi Naskah & Kebebasan Bagian Tengah (Anti-Template & Anti-Repetitif):**
-   - **Hook Pembuka (0–4s):** Wajib tajam dan langsung menyengat masalah utama (*scroll-stopper* 3 detik pertama).
-   - **Bagian Tengah (Bebas & Dinamis):** **DILARANG memakai pola kalimat klise yang berulang** antarepisode (seperti *"Pertama pasang muka polos..."* atau *"Lupain tuh X, gak usah banyak gaya..."*). Bebaskan alur cerita di tengah sesuai konteks masalah: bisa berupa dialog panik, aksi refleks konyol, negosiasi absurd, monolog batin dramatis, atau taktik pura-pura amnesia.
-   - **Ending & CTA (Detik Akhir):** Akhiri dengan punchline menohok dan pertanyaan kubu/pilihan cepat (mis. pilihan 1 atau 2) untuk memicu perdebatan di kolom komentar.
-   - Variasikan lokasi (ruang tamu, dapur, kamar mandi, pasar, mall, parkiran) dan dinamika emosi tokoh.
+### Tahap 1 — Konsep Naskah Viral, Struktur Cerita 6-Langkah, & Desain Karakter
+1. **Struktur Cerita 6-Langkah + Seamless Loop (Anti-Template & Anti-Swipe):**
+   - **Langkah 1 — Kejutan/Konflik Detik ke-1 (0–1s):** Mulai langsung di hal paling mengejutkan secara visual & suara (tanpa intro/sapaan). Penonton harus langsung *melihat* masalahnya bahkan sebelum mendengar narasinya (*visual storytelling on mute*).
+   - **Langkah 2–3 — Taruhan & Eskalasi Masalah:** Jelaskan siapa dan apa taruhannya dalam 1 kalimat singkat, lalu tingkatkan masalahnya secara cepat (*rapid escalation*). Gunakan struktur *recipe* yang terbukti viral, misalnya: *"Di rumah ini ada satu aturan aneh..."* atau *"Trik rahasia suami biar..."* (trik/celah cerdik yang berujung twist).
+   - **Langkah 4–5 — Twist & Jawaban di Akhir:** Simpan *twist* tak terduga dan *payoff* jawaban sebagai hadiah di akhir cerita, bukan di awal.
+   - **Langkah 6 — Seamless Loop (Wajib untuk Tembus >30K View Gate):** Kalimat terakhir **menyambung kembali ke kalimat pertama** agar penonton mengulang video tanpa sadar (*APV > 100%*). **Hindari** penutup klise *"Tulis di komentar!"* di 2 detik terakhir jika memutus *loop*; alihkan pancingan komentar ke teks layar singkat (~detik 18–20) dan *pinned comment*!
+   - Variasikan lokasi (ruang tamu, dapur, kamar mandi, pasar, mall, parkiran, jalan raya) dan dinamika emosi tokoh.
 2. **Panjang Ideal & Struktur (Target 24–30 Detik, 5–6 Scene Eskalasi Cepat):**
    - Jaga durasi total ketat di kisaran **24–30 detik** (bukti data channel: Ep #06 `29,8s` meraih `98,2%` APV, Ep #08 `23,9s` tembus `28K+` views, Ep #09 `25,3s` meraih `80,2%` stayed-to-watch & `103,9%` APV replay, jauh mengungguli video `35–47 detik`).
    - **Hook Universal 50:50 Suami–Istri:** Demografi channel `50,6%` pria & `49,4%` wanita usia `25–44 tahun` (`15,8%` co-view di TV). Kalimat pembuka & judul WAJIB menyentuh konflik rumah tangga universal yang dipahami suami maupun istri di detik ke-1 (hindari istilah niche gaming/terlalu sempit sebagai kalimat pembuka).
@@ -120,8 +121,8 @@ Skrip ini otomatis men-trim presisi `24 fps`, menyetarakan level FX mentah tiap 
 
 ### Tahap 7 — Upload, Penjadwalan Jam Ramai, & SEO YouTube Shorts
 Ikuti detail SOP pada [Panduan YouTube Shorts SEO](./references/youtube-shorts-seo.md):
-1. Siapkan **Judul Hook Deskriptif + Emoji** (`55–75` karakter, mis. `... 😭😂 #shorts` agar kuat di pencarian & browse; hindari judul terlalu singkat tanpa kata kunci suami/istri), **Deskripsi Ringkas** (2 baris + 4–5 hashtag), **`No, it's not made for kids`**, dan **17–20 Tags Skor Tinggi** (`<= 500` karakter total).
-2. Buka `https://studio.youtube.com` (`Create` → `Upload videos`). Jika `setInputFiles` diblokir pada halaman terproteksi akun, minta pengguna memilih video + thumbnail secara manual di panel browser, lalu agen mengisi seluruh metadata di `Details`.
+1. Siapkan **Judul Curiosity Gap + Emoji** (`55–75` karakter, mis. membuka celah rasa penasaran *"Alasan..." / "Aturan Aneh..."* + `😭😂 #shorts` agar kuat di pencarian & browse; hindari judul yang hanya menamai topik tanpa rasa ingin tahu), **Deskripsi Ringkas** (2 baris + 4–5 hashtag), **`No, it's not made for kids`**, dan **17–20 Tags Skor Tinggi** (`<= 500` karakter total).
+2. Buka `https://studio.youtube.com` (`Create` → `Upload videos`). Jika `setInputFiles` diblokir pada halaman terproteksi akun, minta pengguna memilih video + thumbnail (`.jpg`) secara manual di panel browser, lalu agen mengisi seluruh metadata di `Details`. **Wajib set Video language (`Indonesian`) dan upload file `subs.srt`** di tab Subtitles agar YouTube memahami topik video secara akurat.
 3. **Jadwalkan Jam Tayang Terbaik (WIB):** Pilih **`Schedule`** ke jendela aktif Indonesia: **`11:00 AM` WIB** (istirahat siang), **`18:30 WIB`** (30 menit sebelum *primetime* malam `19:00–21:00 WIB`), atau uji A/B antar-episode dengan jarak sehat minimal 12–18 jam.
 4. Verifikasi status `Checks complete. No issues found.`, thumbnail kustom tampil aktif, dan jadwal tayang sesuai.
 
