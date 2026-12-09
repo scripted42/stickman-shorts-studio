@@ -74,6 +74,7 @@ Pilih strategi produksi klip `clips/scene_01.mp4 .. scene_NN.mp4`:
   Pilih model **`Omni 1.2 Flash`** di mode `Video` → `Frames` (`9:16`, `720p`, **`x1`**).
   * **WAJIB `Omni 1.2 Flash` (DILARANG pakai `Veo 3.1 - Lite`):** Hasil uji produksi membuktikan `Veo 3.1 - Lite` tidak konsisten dengan gaya kartun stickman 2D kita; `Omni 1.2 Flash` menjaga garis, warna baju, dan ekspresi tetap stabil.
   * **Aturan Hemat Kredit (`<= 10s`):** Tarif `Omni 1.2 Flash` adalah **`3 kredit/detik`** untuk `3s–10s` (mis. `5s = 15 kredit`, `8s = 24 kredit`), lalu melonjak **2× lipat** di `11s+`. Selalu jaga durasi klip `<= 10s` (ideal `4s–8s`).
+  * **ANTI AUDIO MENUMPUK (WAJIB MULAI EPISODE #12+):** Di setiap prompt video Flow wajib sertakan `mouths closed, no speech, no talking, no voices`. Saat perakitan video, **DILARANG keras membiarkan suara obrolan/gumaman AI dari klip Flow menumpuk dengan narator ElevenLabs** — mute/buang audio klip yang mengandung suara bicara agar audio narator tunggal bersih 100%.
   * Untuk menghemat kuota kredit Flow, padukan 3–5 adegan aksi utama via `Omni 1.2 Flash` dengan 1–2 adegan cutaway/CTA via `build_motion_clip.py` (`0 kredit`).
 
 * **Mode Cadangan (`0 Kredit`) — Wan 2.2 / LTX ZeroGPU I2V:**
