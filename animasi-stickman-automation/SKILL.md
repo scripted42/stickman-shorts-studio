@@ -1,17 +1,23 @@
 ---
 name: animasi-stickman-automation
 description: >-
-  End-to-end hybrid automation workflow (v2.1) for producing vertical 9:16 stickman comedy
+  End-to-end hybrid automation workflow (v4.0) for producing vertical 9:16 stickman comedy
   Shorts/TikTok videos (DRAMA PASUTRI series) with Google Flow Nano Banana 2.1 (0-credit keyframes)
   and Omni 1.2 Flash video generation, ElevenLabs Indonesian voiceover, FFmpeg precision audio/SFX
-  mixing and max-2-word subtitles, 9:16 hook thumbnails, YouTube Shorts SEO/scheduling, creator
-  comment engagement toward YPP monetization, and two-way GitHub bridge collaboration. Includes
-  0-credit fallback modes via FFmpeg micro-motion (build_motion_clip.py) and Wan 2.2 / LTX ZeroGPU.
+  mixing and max-2-word subtitles, 9:16 hook thumbnails (.jpg + .png), YouTube Shorts SEO/scheduling,
+  creator comment engagement toward YPP monetization, and two-way GitHub bridge collaboration.
+  Includes 0-credit fallback modes via FFmpeg micro-motion (build_motion_clip.py) and Wan 2.2 / LTX ZeroGPU.
 ---
 
-# Animasi Stickman Automation (9:16 Hybrid Pipeline v2.1)
+# Animasi Stickman Automation (9:16 Hybrid Pipeline v4.0)
 
 Workflow otomatisasi hybrid end-to-end untuk memproduksi video animasi stickman vertikal (`9:16`) dengan **Google Flow (`Nano Banana 2.1` `0 kredit` + `Omni 1.2 Flash`)** sebagai jalur utama berstandar visual stabil dan **FFmpeg `build_motion_clip.py` (`0 kredit`)** untuk penghematan kredit, siap tayang dengan metadata SEO optimal, jadwal tayang tertarget, dan interaksi komentar awal menuju monetisasi YPP.
+
+> **Ringkasan Standar Wajib v4.0 (Terbukti di Ep #06–#11):**
+> - **Durasi `24–30 detik`** + **Seamless Loop** + **Visual Storytelling on Mute** (judul *Curiosity Gap* + emoji `#shorts`).
+> - **Rasio WAJIB `9:16`** di mode Image & Video Google Flow; **2 Character terpisah** (`Suami` bapak-bapak sedikit buncit, `Istri` cemol hitam + daster kuning mustard), **tepat 2 lengan garis stickman tipis**, **figuran wajib stickman**, dan **properti (tas, barang) konsisten** dari awal sampai akhir.
+> - **Audio Bersih Narator Tunggal (Anti-Menumpuk):** WAJIB mute/buang suara bicara karakter AI dari klip Flow; hanya suara narator ElevenLabs (+ FX lingkungan non-vokal `-41.5 LUFS`).
+> - **Thumbnail & Upload:** Cek nomor episode aktual `#NN`, teks singkat 2–4 kata di `--top-pct 0.102`, wajib simpan **`.jpg` + `.png`**, set **Country `Indonesia`**, **Category `Comedy`**, **Video language `Indonesian`**, **`Not made for kids`**, dan upload **`subs.srt`**.
 
 ### Tiga Pilihan Mesin Produksi Video (Engine Modes):
 * **Mode Utama — Google Flow (`Nano Banana 2.1` + `Omni 1.2 Flash`):** Jalur produksi resmi berstandar visual paling konsisten. Gunakan **`Omni 1.2 Flash`** (`720p`, `x1`, `<= 10s`), dipadukan dengan `build_motion_clip.py` (`0 kredit`) untuk adegan transisi/cutaway guna menghemat kredit. (**DILARANG** memakai `Veo 3.1 - Lite`).
